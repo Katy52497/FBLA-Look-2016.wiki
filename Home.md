@@ -1,0 +1,7 @@
+Welcome to the FBLA-Look-2016 wiki!
+
+I created this very minimal and basic App for the FBLA 2016 . I picked the Mobile App Development as my competitive event because I wanted to do something challenging and learn new things from this experience. Before making this app, I had no knowledge of Java programming and I was not familiar with XML markup language. I was a complete newbie to android development. There were times when I doubted myself and my own choice of topic, but I hate breaking promises and if I decided to do something, I will finish it to the very end.
+
+Thankfully, there are many helpful tutorials and people on the Web. Stack Overflow, Tree House Community, Github..etc are very good places to ask questions and seek help to debug your code. I was very shy to ask questions and interact with all the experts ( I was a newbie and felt embarrassed to ask questions), but I was very lucky to find tons of questions asked by other people that encountered similar errors as me.
+
+Programming is very fun and I enjoyed the process. You may use my project as a base for your own first app project. This wiki will have simple coding tutorials and explanations of the codes I used in my project. And in addition, tips and advice on how to run Android Studio.
